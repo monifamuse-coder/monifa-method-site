@@ -11,10 +11,10 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>BIA After Dark | Slow Kizomba and Bedroom R&amp;B</title>
-<meta name="description" content="BIA After Dark makes slow Kizomba and dark bedroom R&amp;B in English, Portuguese and Cape Verdean Kriolu. Join the late list for The Velvet Hour, a free lyric sheet, and first listen to every new release.">
+<meta name="description" content="BIA After Dark makes slow Kizomba and dark bedroom R&amp;B in English, Portuguese and Cape Verdean Kriolu. Join the late list for the Dark Velvet lyric book and first listen to every new release.">
 <link rel="canonical" href="https://themonifamethod.com/biaafterdark">
 <meta property="og:title" content="BIA After Dark | Slow Kizomba and Bedroom R&amp;B">
-<meta property="og:description" content="Music for after the door closes. English, Português, Kriolu. Join the late list for first listen and a free lyric sheet.">
+<meta property="og:description" content="Music for after the door closes. English, Português, Kriolu. Join the late list for first listen and a free lyric book.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://themonifamethod.com/biaafterdark">
 <meta name="theme-color" content="#0e0b0d">
@@ -131,6 +131,14 @@ h2 { font-family: var(--font-display); font-weight: 400; font-size: clamp(34px, 
 footer { padding-block: 40px 56px; border-top: 1px solid var(--line); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px 24px; }
 footer a { color: var(--muted); }
 
+
+/* start here: Spotify album embed */
+.start { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); gap: 24px 48px; align-items: center; }
+.start p { margin: 14px 0 0; color: var(--muted); max-width: 40ch; }
+.start .btn { display: inline-block; margin-top: 20px; background: var(--accent); color: var(--on-accent); padding: 14px 22px; border-radius: 2px; font-weight: 600; text-decoration: none; }
+.start iframe { width: 100%; height: 352px; border: 0; border-radius: 12px; display: block; background: var(--surface); }
+@media (max-width: 760px) { .start { grid-template-columns: minmax(0, 1fr); } }
+
 /* clips: hidden until at least one file in /biaafterdark/clips/ loads */
 .clips[hidden] { display: none; }
 .clip-row { margin-top: 32px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: 16px; }
@@ -160,7 +168,7 @@ footer a { color: var(--muted); }
       <p class="langs util">English / Português / Kriolu</p>
 
       <form class="signup" id="join" data-signup novalidate>
-        <p class="gift"><strong>Free when you join.</strong> The Velvet Hour: a lyric sheet with 10 Kizomba Velvet tracks in English and Portuguese, plus first listen to every new release.</p>
+        <p class="gift"><strong>Free when you join.</strong> The Dark Velvet lyric book: 12 tracks in English, Portuguese and Kriolu, plus first listen to every new release.</p>
         <label class="util" for="email-top">Your email</label>
         <div class="field">
           <input type="email" id="email-top" name="email_address" placeholder="you@email.com" autocomplete="email" required>
@@ -170,6 +178,18 @@ footer a { color: var(--muted); }
         <p class="status" role="status" aria-live="polite"></p>
       </form>
     </div>
+
+    <section aria-labelledby="start-h">
+      <div class="start">
+        <div>
+          <div class="util">Start here</div>
+          <h2 id="start-h">Dark Velvet</h2>
+          <p>The album listeners return to most. Dark bedroom R&amp;B, Rhodes and sub bass, a whisper close to the microphone. Press play and let the room get quiet.</p>
+          <a class="btn" href="https://open.spotify.com/album/0yrSObjrrbk6oi0f56N3mv" target="_blank" rel="noopener">Open in Spotify</a>
+        </div>
+        <iframe title="Dark Velvet by BIA After Dark on Spotify" src="https://open.spotify.com/embed/album/0yrSObjrrbk6oi0f56N3mv?theme=0" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe>
+      </div>
+    </section>
 
     <section class="clips" id="clips" aria-labelledby="clips-h" hidden>
       <div class="util">After dark, in motion</div>
@@ -226,7 +246,7 @@ footer a { color: var(--muted); }
       <div class="util">The late list</div>
       <h2 id="join2-h">New songs reach you here first</h2>
       <form class="signup" data-signup novalidate>
-        <p class="gift"><strong>The Velvet Hour</strong> arrives in your first email, with the lyrics in English and Portuguese.</p>
+        <p class="gift"><strong>The Dark Velvet lyric book</strong> opens right after you confirm your email.</p>
         <label class="util" for="email-bottom">Your email</label>
         <div class="field">
           <input type="email" id="email-bottom" name="email_address" placeholder="you@email.com" autocomplete="email" required>
