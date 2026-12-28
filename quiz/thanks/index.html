@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-98RQN4FKVR"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-98RQN4FKVR');
+</script>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex">
+<title>Check your inbox | The Monifa Method</title>
+<link rel="canonical" href="https://themonifamethod.com/quiz/thanks">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+<style>
+  :root{ --gold-vibrant:#B04A66; --terracotta:#B8485A; }
+  .cta{ background:var(--gold-vibrant) !important; border-color:var(--gold-vibrant) !important; color:#FFFFFF !important; box-shadow:0 6px 20px rgba(176,74,102,0.35); }
+  .accent{ color:var(--gold-vibrant) !important; }
+  .eyebrow{ color:var(--terracotta) !important; }
+  .th{ max-width:600px; margin:0 auto; padding:56px 24px 72px; text-align:center; }
+  .th h1{ font-family:var(--serif); font-weight:600; font-size:clamp(30px,5vw,42px); line-height:1.15; margin:14px 0 16px; }
+  .th p{ font-size:17px; line-height:1.7; color:var(--ink-muted); margin:0 0 14px; }
+  .th .small{ font-size:14px; }
+</style>
+</head>
+<body>
+<nav class="nav">
+  <a class="nav-wordmark" href="/">The Monifa Method</a>
+  <div class="nav-links">
+    <a class="nav-link" href="/#archive">The Library</a>
+    <a class="nav-link" href="/dark-feminine">Dark Feminine</a>
+    <a class="nav-link" href="/ask-muse">Ask Muse</a>
+  </div>
+</nav>
+
+<main class="th">
+  <p class="eyebrow">Your reading is on its way</p>
+  <h1>Check your <span class="accent">inbox.</span></h1>
+  <p id="line">Your full reading is on its way. If you don't see it in a few minutes, look in Promotions or Spam, and move it to your main inbox so Muse's notes find you.</p>
+  <div class="cta-wrap" style="margin-top:28px;">
+    <a class="cta" id="shelf" href="/#archive">Explore the Library</a>
+    <a class="cta-ghost" href="/dark-feminine">The dark feminine, without the costume</a>
+  </div>
+</main>
+
+<footer>
+  <p style="color:var(--gold); font-size:12px; letter-spacing:2px; text-transform:uppercase;">The Monifa Method</p>
+  <p class="disc" style="max-width:640px; margin:12px auto 0; font-size:13.5px; line-height:1.6;">Muse is an AI guide, openly disclosed. This is recognition and encouragement, not therapy or professional advice. If you ever feel unsafe in a relationship, a specialist service can help: the UK National Domestic Abuse Helpline is on 0808 2000 247 (free, 24 hours).</p>
+  <p style="margin-top:10px;">&copy; 2026 The Monifa Method. All rights reserved. &middot; <a href="/privacy">Privacy</a></p>
+</footer>
+
+<script>
+(function () {
+  var r = null;
+  try { var q = new URLSearchParams(location.search).get("r"); if (q) r = q.charAt(0).toUpperCase() + q.slice(1).toLowerCase(); } catch (e) {}
+  if (!r) { try { r = sessionStorage.getItem("empressQuizResult"); } catch (e) {} }
+  var shelves = { Throne: "/#shelf-throne", Honey: "/#shelf-honey", Fire: "/#shelf-fire" };
+  if (r && shelves[r]) {
+    document.getElementById("line").textContent = "Your full reading for " + r + " is on its way. If you don't see it in a few minutes, look in Promotions or Spam, and move it to your main inbox so Muse's notes find you.";
+    var a = document.getElementById("shelf"); a.href = shelves[r]; a.textContent = "See the " + r + " shelf";
+  }
+})();
+</script>
+</body>
+</html>

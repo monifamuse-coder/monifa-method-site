@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-98RQN4FKVR"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-98RQN4FKVR');
+</script>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Empress Quiz: Which Part Needs You Most Right Now? | The Monifa Method</title>
+<meta name="description" content="A two-minute reflection quiz. Which part of the Empress needs you most right now: Throne, Honey or Fire? Not a diagnosis. Your answers stay in your browser.">
+<link rel="canonical" href="https://themonifamethod.com/quiz">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://themonifamethod.com/quiz">
+<meta property="og:title" content="Which part of the Empress needs you most right now?">
+<meta property="og:description" content="Eight short questions. Throne, Honey or Fire. A reflection, not a diagnosis.">
+<meta property="og:image" content="https://themonifamethod.com/og-image.jpg">
+<meta property="og:site_name" content="The Monifa Method">
+<meta property="og:locale" content="en_GB">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+<style>
+  :root{ --gold-vibrant:#B04A66; --terracotta:#B8485A; }
+  .cta{ background:var(--gold-vibrant) !important; border-color:var(--gold-vibrant) !important; color:#FFFFFF !important; box-shadow:0 6px 20px rgba(176,74,102,0.35); cursor:pointer; font-family:var(--sans); }
+  .cta:hover{ box-shadow:0 8px 26px rgba(176,74,102,0.5); }
+  .cta[disabled]{ opacity:.45; cursor:not-allowed; box-shadow:none; transform:none; }
+  .accent{ color:var(--gold-vibrant) !important; }
+  .eyebrow{ color:var(--terracotta) !important; }
+
+  .qz-page{ max-width:640px; margin:0 auto; padding:40px 24px 64px; }
+  .qz-card{ background:#FFFFFF; border:1px solid rgba(226,160,160,0.45); border-radius:20px; padding:34px 30px; box-shadow:0 10px 34px rgba(176,74,102,0.09); }
+  .qz-card h1{ font-family:var(--serif); font-weight:600; font-size:clamp(28px,5vw,38px); line-height:1.15; text-align:center; margin:12px 0 14px; }
+  .qz-card .lede{ text-align:center; color:var(--ink-muted); font-size:16.5px; line-height:1.65; max-width:480px; margin:0 auto; }
+  .qz-points{ list-style:none; margin:22px auto 6px; padding:0; max-width:440px; font-size:15px; color:var(--ink-muted); }
+  .qz-points li{ padding:6px 0 6px 26px; position:relative; }
+  .qz-points li::before{ content:""; position:absolute; left:4px; top:14px; width:9px; height:9px; border-radius:50%; background:var(--gold-vibrant); opacity:.7; }
+  .qz-center{ display:flex; justify-content:center; margin-top:26px; }
+
+  .qz-progress{ display:flex; align-items:center; gap:12px; margin-bottom:22px; }
+  .qz-bar{ flex:1; height:6px; border-radius:99px; background:var(--bg-blush); overflow:hidden; }
+  .qz-bar i{ display:block; height:100%; width:0; background:var(--gold-vibrant); border-radius:99px; transition:width .25s ease; }
+  .qz-count{ font-size:13px; color:var(--ink-muted); white-space:nowrap; }
+
+  fieldset{ border:0; padding:0; margin:0; min-width:0; }
+  legend{ font-family:var(--serif); font-weight:600; font-size:clamp(21px,3.6vw,26px); line-height:1.35; margin-bottom:18px; padding:0; }
+  .qz-opt{ display:block; position:relative; margin-bottom:12px; }
+  .qz-opt input{ position:absolute; opacity:0; inset:0; width:100%; height:100%; margin:0; cursor:pointer; }
+  .qz-opt span{ display:block; padding:15px 18px 15px 48px; border:1.5px solid rgba(28,28,28,0.14); border-radius:12px; font-size:16px; line-height:1.5; background:#FFFFFF; position:relative; transition:border-color .15s ease, background .15s ease; }
+  .qz-opt span::before{ content:""; position:absolute; left:17px; top:50%; transform:translateY(-50%); width:18px; height:18px; border-radius:50%; border:2px solid rgba(28,28,28,0.3); background:#FFFFFF; }
+  .qz-opt input:checked + span{ border-color:var(--gold-vibrant); background:var(--bg-alt); }
+  .qz-opt input:checked + span::before{ border-color:var(--gold-vibrant); background:radial-gradient(circle,var(--gold-vibrant) 0 45%,#FFFFFF 50%); }
+  .qz-opt input:focus-visible + span{ outline:3px solid rgba(176,74,102,0.45); outline-offset:2px; }
+  .qz-nav{ display:flex; justify-content:space-between; align-items:center; margin-top:22px; gap:12px; }
+  .qz-back{ background:none; border:0; font-family:var(--sans); font-size:15px; color:var(--ink-muted); cursor:pointer; padding:10px 4px; }
+  .qz-back[hidden]{ display:none; }
+  .qz-back:hover{ color:var(--ink); }
+
+  .qz-result h2{ font-family:var(--serif); font-weight:600; font-size:clamp(28px,5vw,38px); line-height:1.15; text-align:center; margin:10px 0 6px; }
+  .qz-result .tag{ text-align:center; font-size:13px; letter-spacing:2px; text-transform:uppercase; color:var(--terracotta); font-weight:600; }
+  .qz-result p{ font-size:17px; line-height:1.7; margin:0 0 14px; }
+  .qz-second{ font-size:15px !important; color:var(--ink-muted); background:var(--bg-alt); border-radius:12px; padding:12px 16px; }
+  .qz-practice{ margin-top:18px; border-left:3px solid var(--gold-vibrant); padding:4px 0 4px 18px; }
+  .qz-practice h3{ font-family:var(--serif); font-size:19px; margin:0 0 4px; }
+  .qz-practice p{ font-size:16px !important; color:var(--ink-muted); margin:0 !important; }
+  .qz-gate{ margin-top:24px; background:var(--bg-alt); border-radius:16px; padding:22px 22px 18px; }
+  .qz-gate h3{ font-family:var(--serif); font-size:21px; margin:0 0 6px; }
+  .qz-gate p{ font-size:15px; line-height:1.6; color:var(--ink-muted); margin:0 0 14px; }
+  .qz-field{ display:flex; gap:10px; flex-wrap:wrap; }
+  .qz-field input[type="email"]{ flex:1 1 220px; min-width:0; padding:14px 16px; border-radius:10px; border:1.5px solid rgba(28,28,28,0.2); font-size:16px; font-family:var(--sans); background:#FFFFFF; }
+  .qz-field input[type="email"]:focus-visible{ outline:3px solid rgba(176,74,102,0.45); outline-offset:1px; }
+  .qz-fine{ font-size:13px !important; margin:12px 0 0 !important; }
+  .qz-fine a{ color:var(--gold-vibrant); }
+  .qz-status{ min-height:20px; font-size:14px; color:var(--terracotta); margin:10px 0 0; }
+  .qz-skip{ text-align:center; margin-top:16px; font-size:15px; }
+  .qz-skip a{ color:var(--gold-vibrant); font-weight:600; }
+  .qz-retake{ background:none; border:0; font-family:var(--sans); font-size:14px; color:var(--ink-muted); text-decoration:underline; cursor:pointer; display:block; margin:18px auto 0; }
+  .qz-safety{ margin-top:22px; font-size:13.5px; color:var(--ink-muted); line-height:1.6; text-align:center; }
+  [hidden]{ display:none !important; }
+  @media (max-width:520px){ .qz-card{ padding:26px 18px; } }
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <a class="nav-wordmark" href="/">The Monifa Method</a>
+  <div class="nav-links">
+    <a class="nav-link" href="/#archive">The Library</a>
+    <a class="nav-link" href="/dark-feminine">Dark Feminine</a>
+    <a class="nav-link" href="/ask-muse">Ask Muse</a>
+    <a class="cta cta--sm always-show" href="https://links.themonifamethod.com/shop/BoundariesGuide" target="_blank" rel="noopener">Get the free guide</a>
+  </div>
+</nav>
+
+<main class="qz-page">
+  <div class="qz-card">
+
+    <!-- INTRO -->
+    <section id="screen-intro">
+      <p class="eyebrow">The Empress quiz</p>
+      <h1>Which part of the Empress <span class="accent">needs you most right now?</span></h1>
+      <p class="lede">Eight short questions about your week. Throne, Honey or Fire: one of them may be asking for a little more of you.</p>
+      <ul class="qz-points">
+        <li>About two minutes. There are no right answers.</li>
+        <li>A reflection, not a diagnosis or a type you have to fit.</li>
+        <li>Your answers stay in your browser. Nothing is sent unless you ask for your reading by email.</li>
+      </ul>
+      <div class="qz-center"><button class="cta" id="start" type="button">Begin &rarr;</button></div>
+    </section>
+
+    <!-- QUESTIONS -->
+    <section id="screen-q" hidden>
+      <div class="qz-progress">
+        <div class="qz-bar" aria-hidden="true"><i id="bar"></i></div>
+        <span class="qz-count" id="count" aria-live="polite"></span>
+      </div>
+      <form id="qform" novalidate>
+        <fieldset id="qfield">
+          <legend id="qtext"></legend>
+          <div id="qopts"></div>
+        </fieldset>
+        <div class="qz-nav">
+          <button type="button" class="qz-back" id="back">&larr; Back</button>
+          <button type="submit" class="cta" id="next" disabled>Next &rarr;</button>
+        </div>
+      </form>
+    </section>
+
+    <!-- RESULT -->
+    <section id="screen-r" class="qz-result" hidden>
+      <p class="tag">Your reflection</p>
+      <h2 id="r-title" tabindex="-1"></h2>
+      <p id="r-body"></p>
+      <p id="r-second" class="qz-second" hidden></p>
+
+      <div class="qz-practice">
+        <h3>A small practice for this week</h3>
+        <p id="r-practice"></p>
+      </div>
+
+      <div class="cta-wrap" style="margin-top:22px;">
+        <a class="cta" id="r-free" href="#" target="_blank" rel="noopener"></a>
+      </div>
+      <p class="qz-fine" style="text-align:center; margin-top:10px;" id="r-free-note"></p>
+
+      <div class="qz-gate">
+        <h3>Want an occasional note from Muse?</h3>
+        <p>Optional. Add your email and I'll send you a short note now and then, in the same honey-not-guru voice. Unsubscribe in one click.</p>
+        <form id="gate" novalidate>
+          <input type="hidden" name="fields[quiz_result]" id="f-result" value="">
+          <label for="email" style="position:absolute;left:-9999px;">Your email address</label>
+          <div class="qz-field">
+            <input type="email" id="email" name="email_address" placeholder="you@email.com" autocomplete="email" required>
+            <button type="submit" class="cta" id="send">Send me the notes</button>
+          </div>
+          <p class="qz-status" id="status" role="status" aria-live="polite"></p>
+          <p class="qz-fine">Your answers never leave your browser. Only your email address and your result (<span id="fine-result"></span>) go to Kit, our email provider. You'll get one email to confirm. <a href="/privacy">Privacy</a></p>
+        </form>
+      </div>
+
+      <p class="qz-skip"><a id="skip" href="/#archive">Show me the shelf &rarr;</a></p>
+      <button class="qz-retake" id="retake" type="button">Retake the quiz</button>
+    </section>
+
+  </div>
+</main>
+
+<footer>
+  <p style="color:var(--gold); font-size:12px; letter-spacing:2px; text-transform:uppercase;">The Monifa Method</p>
+  <p class="disc" style="max-width:640px; margin:12px auto 0; font-size:13.5px; line-height:1.6;">Muse is an AI guide, openly disclosed. This is recognition and encouragement, not therapy or professional advice. If you ever feel unsafe in a relationship, a specialist service can help: the UK National Domestic Abuse Helpline is on 0808 2000 247 (free, 24 hours).</p>
+  <p style="margin-top:10px;">&copy; 2026 The Monifa Method. All rights reserved. &middot; <a href="/privacy">Privacy</a></p>
+</footer>
+
+<script>
+/* ---- Setup ----
+   KIT_FORM_ID: the number of the Kit form you create for this quiz (app.kit.com/forms/designers/<number>).
+   The form posts to app.kit.com/forms/<number>/subscriptions with the email and a hidden custom field
+   "quiz_result" (create a custom field with that key in Kit first; values are Throne, Honey or Fire).
+   Optional: KIT_FORM_ID_BY_RESULT lets you use one Kit form per result instead (set all three, or leave blank).
+   In the Kit form settings, "After confirming redirect to" = https://themonifamethod.com/quiz/thanks
+   Leave KIT_FORM_ID blank and the form shows a "not connected" message instead of silently failing. */
+var KIT_FORM_ID = "";
+var KIT_FORM_ID_BY_RESULT = { Throne: "10395784", Honey: "10395837", Fire: "10395852" };
+
+var QUESTIONS = [
+  { q: "Someone you like goes quiet for a few days. What do you notice in yourself first?",
+    a: { Throne: "I start working out what I did wrong and how to explain myself.",
+         Honey: "I tell myself I don't mind, and tuck my wanting away.",
+         Fire:  "A flash of irritation that I swallow so I don't seem difficult." } },
+  { q: "When you imagine saying a plain \u201cno\u201d to something small, what comes up?",
+    a: { Throne: "A need to explain it fully so it lands gently.",
+         Honey: "Saying no is fine. Saying what I actually want is the harder part.",
+         Fire:  "My chest tightens. I'd rather say yes and resent it later." } },
+  { q: "When you think about your standards in love or friendship, they feel\u2026",
+    a: { Throne: "Blurry. I tend to find out what I don't want after it has happened.",
+         Honey: "Clear on paper, but I rarely ask for more than I'm offered.",
+         Fire:  "Clear, but I let them slide to keep the peace." } },
+  { q: "When something crosses a line with you, what is your first move?",
+    a: { Throne: "Look for proof that I'm not overreacting.",
+         Honey: "Soften it and move on, because I'd rather keep things warm.",
+         Fire:  "Go quiet and swallow it, then snap weeks later." } },
+  { q: "How does wanting something for yourself usually feel?",
+    a: { Throne: "I know what I want, but I hold off until someone approves.",
+         Honey: "Slightly indulgent, or hard to put into words.",
+         Fire:  "Risky, as if wanting more will make me seem too much." } },
+  { q: "Where do you most notice yourself waiting?",
+    a: { Throne: "To be chosen, replied to, or given permission.",
+         Honey: "To feel I've done enough to deserve rest or pleasure.",
+         Fire:  "For the \u201cright moment\u201d to say what I really think." } },
+  { q: "At the end of a long day, what is your usual state?",
+    a: { Throne: "Replaying conversations, trying to work out who meant what.",
+         Honey: "Depleted. I gave a lot and received very little.",
+         Fire:  "Wound tight, with something unsaid still sitting in me." } },
+  { q: "Which sentence would you most like to say, and mean?",
+    a: { Throne: "I know what I'm available for.",
+         Honey: "I'm allowed to want this, and to enjoy it.",
+         Fire:  "No, thank you. That's my answer." } }
+];
+
+var RESULTS = {
+  Throne: {
+    title: "Your Throne needs you.",
+    body: "You may be spending a lot of energy explaining yourself, waiting to be chosen, or letting other people's replies decide what you are worth. The Throne is the part of the Empress that decides what she is available for, and says it once, calmly. That isn't a flaw in you. For many women it is a muscle nobody asked them to use.",
+    practice: "Finish two sentences on paper: \u201cI'm available for\u2026\u201d and \u201cI'm not available for\u2026\u201d. Keep them short. You don't have to tell anyone.",
+    free: "https://links.themonifamethod.com/shop/BoundariesGuide", freeName: "The Boundaries Guide",
+    shelf: "/#shelf-throne"
+  },
+  Honey: {
+    title: "Your Honey is waiting.",
+    body: "You may be skilled at giving and out of practice at receiving. Honey is the Empress's yes: pleasure, softness, desire and being cared for without earning it. It isn't indulgence. It is what refills the cup that everything else pours from.",
+    practice: "Choose one small pleasure this week and take it without justifying it to anyone, including yourself. Notice what it's like to receive it.",
+    free: "https://links.themonifamethod.com/shop/TheIdentityShiftWorkbook", freeName: "The Identity Shift (pay what you want)",
+    shelf: "/#shelf-honey"
+  },
+  Fire: {
+    title: "Your Fire is trying to speak.",
+    body: "You may be swallowing a no, or an honest anger, and feeling it later as resentment or tiredness. Fire is the Empress's clear no: anger as information about where a line was crossed. It isn't cruelty or revenge. It is you, taking your own edges seriously.",
+    practice: "Once this week, notice a moment you wanted to say no. Write down what the no would have been. You don't have to act on it yet.",
+    free: "https://links.themonifamethod.com/shop/88370962-c4a0-4d61-a9e2-b684d45ed3a4", freeName: "The Sacred Shadow & Self-Reclamation Journal",
+    shelf: "/#shelf-fire"
+  }
+};
+var ORDER = ["Throne", "Honey", "Fire"];
+
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  var screens = { intro: $("screen-intro"), q: $("screen-q"), r: $("screen-r") };
+  var answers = [];       // chosen key per question
+  var orders = [];        // shuffled key order per question
+  var current = 0;
+  var result = null;
+
+  function show(name) {
+    Object.keys(screens).forEach(function (k) { screens[k].hidden = (k !== name); });
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  }
+  function shuffle(arr) {
+    var a = arr.slice();
+    for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var t = a[i]; a[i] = a[j]; a[j] = t; }
+    return a;
+  }
+  function begin() {
+    answers = []; current = 0; result = null;
+    orders = QUESTIONS.map(function () { return shuffle(ORDER); });
+    $("status").textContent = "";
+    show("q"); render();
+    try { gtag("event", "quiz_start", { event_category: "empress_quiz" }); } catch (e) {}
+  }
+  function render() {
+    var item = QUESTIONS[current];
+    $("qtext").textContent = item.q;
+    var box = $("qopts"); box.innerHTML = "";
+    orders[current].forEach(function (key, i) {
+      var label = document.createElement("label"); label.className = "qz-opt";
+      var input = document.createElement("input");
+      input.type = "radio"; input.name = "q" + current; input.value = key; input.id = "q" + current + "o" + i;
+      if (answers[current] === key) input.checked = true;
+      input.addEventListener("change", function () { answers[current] = key; $("next").disabled = false; });
+      var span = document.createElement("span"); span.textContent = item.a[key];
+      label.appendChild(input); label.appendChild(span); box.appendChild(label);
+    });
+    $("count").textContent = "Question " + (current + 1) + " of " + QUESTIONS.length;
+    $("bar").style.width = (((current) / QUESTIONS.length) * 100) + "%";
+    $("next").disabled = !answers[current];
+    $("next").innerHTML = (current === QUESTIONS.length - 1) ? "See my reflection &rarr;" : "Next &rarr;";
+    $("back").hidden = (current === 0);
+    var first = box.querySelector("input"); if (first && window.matchMedia("(pointer:fine)").matches) { /* keep focus natural */ }
+  }
+  function score() {
+    var tally = { Throne: 0, Honey: 0, Fire: 0 };
+    answers.forEach(function (k) { if (tally[k] !== undefined) tally[k]++; });
+    var ranked = ORDER.slice().sort(function (a, b) { return tally[b] - tally[a]; }); // stable: ties keep Throne, Honey, Fire order
+    var out = { primary: ranked[0], tally: tally, second: null };
+    if (tally[ranked[1]] > 0 && tally[ranked[1]] >= tally[ranked[0]] - 1) out.second = ranked[1];
+    return out;
+  }
+  function showResult() {
+    result = score();
+    var r = RESULTS[result.primary];
+    $("r-title").textContent = r.title;
+    $("r-body").textContent = r.body;
+    var sec = $("r-second");
+    if (result.second) { sec.textContent = "You're close on " + result.second + " too. Most women carry more than one of these at once, and some days you need a different one."; sec.hidden = false; }
+    else { sec.hidden = true; }
+    $("f-result").value = result.primary;
+    $("fine-result").textContent = result.primary;
+    $("skip").href = r.shelf;
+    $("skip").textContent = "Show me the " + result.primary + " shelf \u2192";
+    $("r-practice").textContent = r.practice;
+    $("r-free").href = r.free; $("r-free").textContent = "Get the free piece: " + r.freeName + " \u2192";
+    $("r-free-note").textContent = "Free. You'll be asked for a name and email at checkout.";
+    show("r");
+    $("r-title").focus({ preventScroll: true });
+    try { gtag("event", "quiz_complete", { event_category: "empress_quiz", event_label: result.primary }); } catch (e) {}
+  }
+
+  $("start").addEventListener("click", begin);
+  $("retake").addEventListener("click", begin);
+  $("back").addEventListener("click", function () { if (current > 0) { current--; render(); } });
+  $("qform").addEventListener("submit", function (e) {
+    e.preventDefault();
+    if (!answers[current]) return;
+    if (current < QUESTIONS.length - 1) { current++; render(); } else { $("bar").style.width = "100%"; showResult(); }
+  });
+
+  var gate = $("gate");
+  gate.addEventListener("submit", function (e) {
+    var status = $("status");
+    var input = $("email");
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(input.value.trim());
+    if (!ok) { e.preventDefault(); status.textContent = "That email looks incomplete. Check it and try again."; input.focus(); return; }
+    var formId = (KIT_FORM_ID_BY_RESULT[result.primary] || KIT_FORM_ID || "").trim();
+    if (!formId) { e.preventDefault(); status.textContent = "The email sign-up is not connected yet, so nothing was saved. Please try again soon."; return; }
+    gate.action = "https://app.kit.com/forms/" + formId + "/subscriptions";
+    gate.method = "post";
+    try { sessionStorage.setItem("empressQuizResult", result.primary); } catch (err) {}
+    try { gtag("event", "generate_lead", { event_category: "empress_quiz", event_label: result.primary }); } catch (err) {}
+  });
+})();
+</script>
+</body>
+</html>
