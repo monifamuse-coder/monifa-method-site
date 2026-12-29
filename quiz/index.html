@@ -83,6 +83,7 @@
   .qz-safety{ margin-top:22px; font-size:13.5px; color:var(--ink-muted); line-height:1.6; text-align:center; }
   [hidden]{ display:none !important; }
   @media (max-width:520px){ .qz-card{ padding:26px 18px; } }
+  .qz-card{ --ink:#2A1A20; --ink-muted:#54404A; color:#2A1A20; }
 </style>
 </head>
 <body>
@@ -90,8 +91,8 @@
 <nav class="nav">
   <a class="nav-wordmark" href="/">The Monifa Method</a>
   <div class="nav-links">
-    <a class="nav-link" href="/#archive">The Library</a>
-    <a class="nav-link" href="/dark-feminine">Dark Feminine</a>
+    <a class="nav-link" href="/archive">Archive</a>
+    <a class="nav-link" href="/#dark-feminine">Dark Feminine</a>
     <a class="nav-link" href="/ask-muse">Ask Muse</a>
     <a class="cta cta--sm always-show" href="https://links.themonifamethod.com/shop/BoundariesGuide" target="_blank" rel="noopener">Get the free guide</a>
   </div>
@@ -163,7 +164,7 @@
         </form>
       </div>
 
-      <p class="qz-skip"><a id="skip" href="/#archive">Show me the shelf &rarr;</a></p>
+      <p class="qz-skip"><a id="skip" href="/archive">Show me the shelf &rarr;</a></p>
       <button class="qz-retake" id="retake" type="button">Retake the quiz</button>
     </section>
 
@@ -228,21 +229,21 @@ var RESULTS = {
     body: "You may be spending a lot of energy explaining yourself, waiting to be chosen, or letting other people's replies decide what you are worth. The Throne is the part of the Empress that decides what she is available for, and says it once, calmly. That isn't a flaw in you. For many women it is a muscle nobody asked them to use.",
     practice: "Finish two sentences on paper: \u201cI'm available for\u2026\u201d and \u201cI'm not available for\u2026\u201d. Keep them short. You don't have to tell anyone.",
     free: "https://links.themonifamethod.com/shop/BoundariesGuide", freeName: "The Boundaries Guide",
-    shelf: "/#shelf-throne"
+    shelf: "/archive#shelf-throne"
   },
   Honey: {
     title: "Your Honey is waiting.",
     body: "You may be skilled at giving and out of practice at receiving. Honey is the Empress's yes: pleasure, softness, desire and being cared for without earning it. It isn't indulgence. It is what refills the cup that everything else pours from.",
     practice: "Choose one small pleasure this week and take it without justifying it to anyone, including yourself. Notice what it's like to receive it.",
     free: "https://links.themonifamethod.com/shop/TheIdentityShiftWorkbook", freeName: "The Identity Shift (pay what you want)",
-    shelf: "/#shelf-honey"
+    shelf: "/archive#shelf-honey"
   },
   Fire: {
     title: "Your Fire is trying to speak.",
     body: "You may be swallowing a no, or an honest anger, and feeling it later as resentment or tiredness. Fire is the Empress's clear no: anger as information about where a line was crossed. It isn't cruelty or revenge. It is you, taking your own edges seriously.",
     practice: "Once this week, notice a moment you wanted to say no. Write down what the no would have been. You don't have to act on it yet.",
     free: "https://links.themonifamethod.com/shop/88370962-c4a0-4d61-a9e2-b684d45ed3a4", freeName: "The Sacred Shadow & Self-Reclamation Journal",
-    shelf: "/#shelf-fire"
+    shelf: "/archive#shelf-fire"
   }
 };
 var ORDER = ["Throne", "Honey", "Fire"];
